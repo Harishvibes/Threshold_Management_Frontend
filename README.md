@@ -12,7 +12,6 @@ Admins define numeric limits for any metric, operators submit readings, and the 
 |---|---|
 | **Live Frontend** | [https://thresholdmanagement.vercel.app/](https://thresholdmanagement.vercel.app/) |
 | **Live Backend** | [https://threshold-management.onrender.com/](https://threshold-management.onrender.com/) |
-| **Backend Repository** | [Threshold_Alert_Backend](https://github.com/Harishvibes/Threshold_Alert_Backend) |
 
 > The backend runs on Render's free tier, so the first request after a period of inactivity can take up to a minute.
 
