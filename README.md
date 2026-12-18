@@ -10,7 +10,7 @@ Admins define numeric limits for any metric, operators submit readings, and the 
 
 | Resource | URL |
 |---|---|
-| **Live Frontend** | [PASTE_FRONTEND_URL_HERE](https://thresholdmanagement.vercel.app/) |
+| **Live Frontend** | [https://thresholdmanagement.vercel.app/](https://thresholdmanagement.vercel.app/) |
 | **Live Backend** | [https://threshold-management.onrender.com/](https://threshold-management.onrender.com/) |
 | **Backend Repository** | [Threshold_Alert_Backend](https://github.com/Harishvibes/Threshold_Alert_Backend) |
 
